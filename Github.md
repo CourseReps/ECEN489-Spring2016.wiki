@@ -28,4 +28,4 @@ Github supports markdown which allows you to do some simple formatting within gi
 
 #Repository options
 ![repository options] (https://github.com/CourseReps/ECEN489-Spring2016/blob/master/Students/keabro/repooptions.png)
-repositories on the github website have some other features. Pulse and graph are some statistics about the repository and commits made. 
+repositories on the github website have some other features. Pulse and graph are some statistics about the repository and commits made. The issues tab is a good place to discuss bugs or problems with your team. The wiki link which of course goes to the wiki page where this tutorial will be located.
