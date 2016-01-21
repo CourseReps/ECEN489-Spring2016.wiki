@@ -20,5 +20,5 @@ The second step is to name your repository. Pick a name that is relevant to what
 
 ![Third repo Page](https://github.com/CourseReps/ECEN489-Spring2016/blob/master/Students/keabro/createrepo3.png)
 
-This sections shows a couple of options. You can choose to use github's desktop application or it gives you some other was to initialize the repository through command line. Since we checked the initialize the repository with a readme we just need to go to whatever github/git user interface you're going to use and then clone your repository using the link. In this case https://github.com/shannock/tutorialrepo.git as provided in the this most recent picture.
+This sections shows a couple of options. You can choose to use github's desktop application or it gives you some other ways to initialize the repository through command line. Since we checked the initialize the repository with a readme we just need to go to whatever github/git user interface you're going to use and then clone your repository using the link. In this case https://github.com/shannock/tutorialrepo.git as provided in the this most recent picture.
 
