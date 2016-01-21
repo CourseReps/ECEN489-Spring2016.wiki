@@ -3,9 +3,16 @@ Github is a hosting service for git based repositories. It has also evolved into
 
 #Account creation
 On the main page you can easily follow the prompts in order to create an account
+![Account Creation](https://github.com/CourseReps/ECEN489-Spring2016/blob/master/Students/keabro/accountcreation.png)
 After creating an account I would suggest going through some of their tutorials on git.
 Once your account is created you can add some descriptions as well as a profile picture for others to identify you.
 
 # Creating a Repository
 Before creating a repository you will need to verify your account through the link that was sent to your e-mail.
+![First repo Page](https://github.com/CourseReps/ECEN489-Spring2016/blob/master/Students/keabro/createrepo.png)
+Hit the create repository button to start creating your repository
+![Second repo Page](https://github.com/CourseReps/ECEN489-Spring2016/blob/master/Students/keabro/createrepo2.png)
+The second step is to name your repository. Pick a name that is relevant to what you are putting in the repository. For the example i'm naming it tutorialrepo. There are also a couple of other things you can set. For instance you can pick whether your repository is public or private. We are also going to check to initialize the repository with a readme. This enables us to clone the repository immediately.
+![Third repo Page](https://github.com/CourseReps/ECEN489-Spring2016/blob/master/Students/keabro/createrepo3.png)
+This sections shows a couple of options. You can choose to use github's desktop application or it gives you some other was to initialize the repository through command line. Since we checked the initialize the repository with a readme we just need to go to whatever github/git user interface you're going to use and then clone your repository using the link. In this case https://github.com/shannock/tutorialrepo.git as provided in the this most recent picture.
 
