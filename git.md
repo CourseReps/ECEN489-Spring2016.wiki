@@ -6,7 +6,7 @@ Git is a source code management system that features distributed storage and emp
 
 Git allows multiple users to work on a project simultaneously and keep their files up-to-date with each other. The "distributed" aspect of Git means that instead of having one central repository, like with SVN, that users push to and pull from, everyone has a local copy of the repo, making their changes as needed, and can update the central copy so others can be in sync. One advantage of this system is that it makes the repository robust against failure of the central server's data storage mechanism (or failure of any local copy for that matter). Changes can also be made and committed offline and later simply pushed to the server. Git also keeps "snapshots" of the repository, allowing for a rollback to a stable version if something were to irreparably corrupt the latest branch of the repo.
 
-## Workflow  
+## States  
 Files can be in several states (revealed by "git status"):  
 -Untracked: New files that have not been added to the list of files git should track. Use "git add".  
 -Staged: File has been added to the tracking list, but has not been written to the repository. Use "git commit".  
@@ -72,7 +72,7 @@ Removes a file from the repository. Simply deleting the file from your hard driv
 Writes changes into the local repo database with an optional message  
 
     git reset  
-Undoes local add/commit operations since last update
+Unstages staged files  
 
     git push  
 Sends your updated copy of the repo to the central server (Local copy must be up to date first)  
