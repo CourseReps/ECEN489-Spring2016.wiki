@@ -8,4 +8,10 @@ Make sure to read the tip of the day every time you open IntelliJ. They are very
 On the left is the Project Overview. This shows the source files and external libraries in use. One the right is the editor. The first thing you might want to do is to change some settings around. Go to **File -> Settings...** to see what you can change. Some of the important options are
 * Coding Style
 * Complier Options
+* Plugin Options 
+After you have selected all of your settings, you can export those settings for other people to use by going to **File->Export Settings**.
+
+Before I say anymore the shortcut **Shift+Ctl+A** (windows) will bring up the **Find Action** bar to wuickly get you anywhere
+
+
 
