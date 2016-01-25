@@ -20,5 +20,6 @@ After you have done this move down to **Git**. This is where you can configure t
 
 You can perform any git command from inside IntelliJ if you prefer. It also allows for the side by side comparison of code discrepancies. 
 
+For further help,tips,tricks, and information [youtube is your best friend](https://www.youtube.com/playlist?list=PLPZy-hmwOdEXdOtXdFzyx_XCnrF_oD2Ft)
 
 
