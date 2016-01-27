@@ -12,7 +12,7 @@ Threads and process have their separate private run time stack but all threads s
 *Stackoverflow
 
 ## Multitasking & Multithreading
-Multitasking refers to computer's ability to perform multiple jobs concurrently. Thread is a sequence of execution within a program. Multithread refers to multiple threads of control within a single program.(chrome tabs - thread. Chrome is process. Threads are a sub part of process)
+Multitasking refers to computer's ability to perform multiple jobs concurrently. Thread is a sequence of execution within a program. Multithread refers to multiple threads of control within a single program.(eg chrome tabs - thread. Chrome is process. Threads are a sub part of process)
 
 ### Thread Advantages
 *  Maintain responsiveness of application
@@ -23,7 +23,8 @@ Multitasking refers to computer's ability to perform multiple jobs concurrently.
 
 ## Creating Threads
 *   Sub classing the Thread class and instantiating a new object of that class
-*   Implementing the Runnable interface
+*   Implementing the Runnable interface  
+
 In both cases run() method should be implemented
 
 
