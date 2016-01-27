@@ -1,1 +1,1 @@
-* What is Google Fusion Tables?
+# What is Google Fusion Tables?
