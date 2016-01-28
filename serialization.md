@@ -16,6 +16,6 @@ Many types of data can be dealt with as simply a stream of bytes. In this C exam
     }  
 
 ### Example Code
-[Server](https://github.com/CourseReps/ECEN489-Spring2016/Students/tbranyon/examples/CServer.c)  
+[Server](https://github.com/CourseReps/ECEN489-Spring2016/Students/tbranyon/examples/CppServer.cpp)  
 
-[Client](https://github.com/CourseReps/ECEN489-Spring2016/Students/tbranyon/examples/CClient.c)
+[Client](https://github.com/CourseReps/ECEN489-Spring2016/Students/tbranyon/examples/CppClient.cpp)
