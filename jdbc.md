@@ -14,9 +14,13 @@
 
 ### JDBC Architecture
 
-The JDBC API uses a driver manager and database-specific drivers to provide transparent connectivity to heterogeneous databases. What the device manager does is ensure that the correct driver is used to access each data source. Below is a hierarchy of the architectural diagram show at the high level the Java application all the way to drivers and the specific databases (Figure 1).
+The JDBC API uses a driver manager and database-specific drivers to provide transparent connectivity to heterogeneous databases. What the device manager does is ensure that the correct driver is used to access each data source. Below is a hierarchy of the architectural diagram show at the high level the Java application all the way to drivers and the specific databases **(Figure 1)**.
 
-   ![](http://www.tutorialspoint.com/jdbc/images/jdbc-architecture.jpg)
+   ![Architectural design of JDBC](http://www.tutorialspoint.com/jdbc/images/jdbc-architecture.jpg)
+  
 
-
+** Common JDBC Components **
+- DriverManager:
+- DriverManager:
+- DriverManager:
 ### JDBC Sample Code 
