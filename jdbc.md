@@ -41,8 +41,10 @@ The sample seen below can serve as a template when you need to create your own J
 
 1. Make sure to download the latest version of sqlite-jdbc-(VERSION).jar from the sqlite-jdbc repository and select **sqlite-jdbc-3.8.11.2.jar** : https://bitbucket.org/xerial/sqlite-jdbc/downloads
 
- 2. Copy and paste the following example as SQLiteJDBC.java, and make sure the SQLite JDBC .jar file is in your class path.
-`import java.sql.*;
+ 2. Copy and paste the following example as *SQLiteJDBC.java*, and make sure the SQLite JDBC .jar file is in your class path.
+
+```java
+import java.sql.*;
 
 public class SQLiteJDBC
 {
@@ -59,4 +61,6 @@ public class SQLiteJDBC
     System.out.println("Opened database successfully");
   }
 }
-`
+```
+Once you save the .java file, open your Command prompt and enter the following as seen below to access and run the .java file and the JDBC driver .jar file.
+
