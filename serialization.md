@@ -22,6 +22,7 @@ In this C example, a .png image is read into a program as its individual bytes a
     {
         bytes_read = fread(buf, sizeof(char), sizeof(buf), fp); //read as many bytes as possible from the image
         write(socketfd, buf, bytes_read); //serially write as many bytes as we have in the buffer to the socket
+        bzero(buf, sizeof(buf));
     }  
 
 ### Example Code  
