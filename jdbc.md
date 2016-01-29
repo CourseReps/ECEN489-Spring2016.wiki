@@ -19,8 +19,44 @@ The JDBC API uses a driver manager and database-specific drivers to provide tran
    ![Architectural design of JDBC](http://www.tutorialspoint.com/jdbc/images/jdbc-architecture.jpg)
   
 
-** Common JDBC Components **
-- DriverManager:
-- DriverManager:
-- DriverManager:
-### JDBC Sample Code 
+**Common JDBC Components**
+
+- *DriverManager* : This class manages a list of database drivers. Matches connection requests from the java application with the proper database driver using communication sub protocol. The first driver that recognizes a certain subprotocol under JDBC will be used to establish a database Connection.
+
+- *Driver*: This interface handles the communications with the database server. You will interact directly with Driver objects very rarely. Instead, you use DriverManager objects, which manages objects of this type. It also abstracts the details associated with working with Driver objects.
+
+- *Connection*: This interface with all methods for contacting a database. The connection object represents communication context, i.e., all communication with database is through connection object only.
+
+- *Statement*: You use objects created from this interface to submit the SQL statements to the database. Some derived interfaces accept parameters in addition to executing stored procedures.
+
+- *ResultSet*: These objects hold data retrieved from a database after you execute an SQL query using Statement objects. It acts as an iterator to allow you to move through its data.
+
+- *SQLException*: This class handles any errors that occur in a database application.
+
+## JDBC Sample Code 
+
+Six steps occur when creating a JDBC application: *Import the packages*, *Register the JDBC driver*, *Open a connection*, *Execute a query*, *Extract data from result set*, *Clean up the environment*.
+
+The sample seen below can serve as a template when you need to create your own JDBC application in the future.
+
+1. Make sure to download the latest version of sqlite-jdbc-(VERSION).jar from the sqlite-jdbc repository and select **sqlite-jdbc-3.8.11.2.jar** : https://bitbucket.org/xerial/sqlite-jdbc/downloads
+
+ 2. Copy and paste the following example as SQLiteJDBC.java, and make sure the SQLite JDBC .jar file is in your class path.
+`import java.sql.*;
+
+public class SQLiteJDBC
+{
+  public static void main( String args[] )
+  {
+    Connection c = null;
+    try {
+      Class.forName("org.sqlite.JDBC");
+      c = DriverManager.getConnection("jdbc:sqlite:test.db");
+    } catch ( Exception e ) {
+      System.err.println( e.getClass().getName() + ": " + e.getMessage() );
+      System.exit(0);
+    }
+    System.out.println("Opened database successfully");
+  }
+}
+`
