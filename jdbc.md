@@ -6,4 +6,17 @@
 
 ### Pre-Requisites for JDBC
 
-  
+  In order to use JDBC effectively, you must have the following installed:
+
+- CORE Java Programming, refer to the previous tutorial for further instructions: https://github.com/CourseReps/ECEN489-Spring2016/wiki/java, https://github.com/CourseReps/ECEN489-Spring2016/wiki/intellij
+
+- SQLite, refer to the previous tutorial for further instructions: https://github.com/CourseReps/ECEN489-Spring2016/wiki/sqlite
+
+### JDBC Architecture
+
+The JDBC API uses a driver manager and database-specific drivers to provide transparent connectivity to heterogeneous databases. What the device manager does is ensure that the correct driver is used to access each data source. Below is a hierarchy of the architectural diagram show at the high level the Java application all the way to drivers and the specific databases (Figure 1).
+
+   ![](http://www.tutorialspoint.com/jdbc/images/jdbc-architecture.jpg)
+
+
+### JDBC Sample Code 
