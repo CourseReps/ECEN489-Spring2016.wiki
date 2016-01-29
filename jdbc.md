@@ -68,7 +68,7 @@ Below is how to enter the information in a command prompt:
 
 `$javac SQLiteJDBC.java`
 
-`$java -classpath ".:sqlite-jdbc-3.7.2.jar" SQLiteJDBC`
+`$java -classpath ".:sqlite-jdbc-3.8.11.2.jar" SQLiteJDBC`
 
 If you are running Windows then below is how to access SQLiteJDBC via command prompt:
 
