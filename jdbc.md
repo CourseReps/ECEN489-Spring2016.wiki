@@ -65,15 +65,17 @@ public class SQLiteJDBC
 Once you save the .java file, open your Command prompt and enter the following as seen below to access and run the .java file and the JDBC driver .jar file.
 
 Below is how to enter the information in a command prompt:
-`$javac SQLiteJDBC.java
-`
-`$java -classpath ".:sqlite-jdbc-3.7.2.jar" SQLiteJDBC
-`
+
+`$javac SQLiteJDBC.java`
+
+`$java -classpath ".:sqlite-jdbc-3.7.2.jar" SQLiteJDBC`
+
 If you are running Windows then below is how to access SQLiteJDBC via command prompt:
-`$javac SQLiteJDBC.java
-`
-`$java -classpath ".;sqlite-jdbc-3.7.2.jar" SQLiteJDBC
-`
+
+`$javac SQLiteJDBC.java`
+
+`$java -classpath ".;sqlite-jdbc-3.7.2.jar" SQLiteJDBC`
+
 The result should read **Opened database successfully**. 
 
 Once you reach this point, you have successfully connected java to your SQLite database!
