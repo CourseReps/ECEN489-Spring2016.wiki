@@ -86,3 +86,4 @@ Below are some good resourceful websites on JDBC:
 - http://www.tutorialspoint.com/jdbc/jdbc-sample-code.htm
 - https://docs.oracle.com/javase/tutorial/jdbc/basics/
 
+To add external .jar files to IntelliJ IDEA, refer to this link: https://stackoverflow.com/questions/1051640/correct-way-to-add-external-jars-lib-jar-to-an-intellij-idea-project
