@@ -3,7 +3,7 @@
 Data serialization, for our purposes, simply refers to taking a block of data and transmitting it one byte at a time over some interface. This tutorial will give an example using sockets and the C programming language, but the concepts are the same for Java.  
 
 ### Serializing text/numerical data  
-One common application for this technique is in sending a mix of quantitative and qualitative information all at once in a big string of characters. The following C example transmits a number of fields over a TCP socket.  
+One common application for this technique is in sending a mix of quantitative and qualitative information all at once in a big string of characters. The following C example transmits a number of fields over a TCP socket. This is done with the expectation that the receiving end will parse the transmitted string and that there is some previously agreed upon format for the data string.  
 
     char buf[] = "Time: 15:05CST,\n
                   Temperature: 50F,\n
