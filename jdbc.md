@@ -80,6 +80,8 @@ The result should read **Opened database successfully**.
 
 Once you reach this point, you have successfully connected java to your SQLite database!
 
+### Further Resources
+
 Below are some good resourceful websites on JDBC:
 
 - http://www.tutorialspoint.com/sqlite/sqlite_java.htm
