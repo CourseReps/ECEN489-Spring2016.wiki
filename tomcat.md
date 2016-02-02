@@ -24,3 +24,10 @@ sudo apt-get install tomcat7-examples
 
 Download the Windows installer for Tomcat7 from the Apache Tomcat Homepage and run the installer.
 
+#3. Managing Apache Tomcat
+##3.1. Start Tomcat on Ubuntu (Linux)
+
+In Ubuntu the Tomcat server is started automatically. To restart Tomcat use the following command.
+
+netsync
+
