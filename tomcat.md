@@ -127,3 +127,6 @@ To allow directory browsing via Apache Tomcat change the listings parameter in t
     </servlet> 
 
 ```
+
+#6. Eclipse integration
+[link](http://stackoverflow.com/questions/17868232/how-to-use-tomcat-8-in-eclipse)
