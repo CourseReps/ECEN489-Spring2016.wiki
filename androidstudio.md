@@ -1,4 +1,4 @@
-#Android Studio 
+###Android Studio 
 
 The official IDE for Android Application development is based on IntelliJ IDEA. Additional features found in this IDE include (not limited to):
 
@@ -14,9 +14,9 @@ For Windows 8 users go to Control Panel -> System -> Advanced system settings ->
 
 Download Android Studio and install any additional packages from the SDK manager that you need.
 
-Android Studio Tour
+##Android Studio Tour
 
-Android Project Structure
+#Android Project Structure
 
 Your App has two main entities:
 
@@ -24,11 +24,11 @@ What you want your app to do
 How you want your app to look
 Android Studio has a distinct way of managing these two entities. One are your JAVA files, the other are your XML files.
 
-Image
 
 Java
 Can be found under the src/main/java directory
 Controls the intent of an activity
+
 Resources
 Found under the res folder
 Drawable folders that hold images
@@ -43,7 +43,8 @@ Activities
 Services
 Content Providers
 Broadcast Receivers
-The Manifest File
+
+### The Manifest File
 
 Before the system can start an any app component, the system must know that component exists by reading the app's AndroidManifest.xml file. Your app must declare all its components in this file, which must be at the root of the app project directory.
 
