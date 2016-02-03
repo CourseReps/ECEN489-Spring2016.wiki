@@ -130,7 +130,9 @@ To allow directory browsing via Apache Tomcat change the listings parameter in t
 
 #6. Eclipse integration
 [link](http://stackoverflow.com/questions/17868232/how-to-use-tomcat-8-in-eclipse)
-solve error - 
 
- 
-sudo cp -r /Library/Tomcat/webapps/ROOT/ ~/Documents/eclipse_ee_workspace/.metadata/.plugins/org.eclipse.wst.server.core/tmp0/wtpwebapps
+
+ change directory to tomcat directory to solve 404 error. Also add WTP plugins.
+
+#7 First Program on apache tomcat
+[tutorial](http://www.tutorialspoint.com/articles/run-your-first-jsp-program-in-apache-tomcat-server)
