@@ -4,6 +4,40 @@ Apache Tomcat is a web container which allows to run servlet and JavaServer Page
 Apache Tomcat also provides by default a HTTP connector on port 8080, i.e., Tomcat can also be used as HTTP server. But the performance of Tomcat is not as good as the performance of a designated web server, like the Apache HTTP server.
 
 # 2. Installation
+
+##2.0 MAC
+1.Download a binary distribution of the core module: apache-tomcat-8.0.30.tar.gz from [link](http://tomcat.apache.org/download-80.cgi). I picked the tar.gz in Binary Distributions / Core section.
+
+ 
+2.Opening/unarchiving the archive will create a folder structure in your Downloads folder: (btw, this free Unarchiver app is perfect for all kinds of compressed files and superior to the built-in Archive Utility.app)
+~/Downloads/apache-tomcat-8.0.30
+
+ 
+3.Open to Terminal app to move the unarchived distribution to /usr/local
+```javascript
+sudo mkdir -p /usr/local
+sudo mv ~/Downloads/apache-tomcat-8.0.30 /usr/local
+```
+
+
+4.To make it easy to replace this release with future releases, we are going to create a symbolic link that we are going to use when referring to Tomcat (after removing the old link, you might have from installing a previous version):
+
+```javascript
+sudo rm -f /Library/Tomcat
+sudo ln -s /usr/local/apache-tomcat-8.0.30 /Library/Tomcat
+```
+
+5.Change ownership of the /Library/Tomcat folder hierarchy:
+```javascript
+sudo chown -R <your_username> /Library/Tomcat
+```
+6.Make all scripts executable:
+```javascript
+sudo chmod +x /Library/Tomcat/bin/*.sh
+```
+![](https://wolfpaulus.com/wp-content/uploads/2015/09/tc8030.png)
+ 
+
 ##2.1. Ubuntu Linux
 
 For Ubuntu you can install Tomcat via the following commands.
@@ -93,4 +127,3 @@ To allow directory browsing via Apache Tomcat change the listings parameter in t
     </servlet> 
 
 ```
-
