@@ -32,5 +32,23 @@ Download the Windows installer for Tomcat7 from the Apache Tomcat Homepage and r
 
 In Ubuntu the Tomcat server is started automatically. To restart Tomcat use the following command.
 
-netsync
+```javascript
+# Restart
+sudo /etc/init.d/tomcat7 restart
+
+# Stop 
+sudo /etc/init.d/tomcat7 stop 
+```
+##3.2. Start Tomcat on Windows
+
+To start Tomcat use tomcat7.exe in the bin directory.
+
+##3.3. Test Tomcat
+
+The default port for Tomcat is 8080. After starting Tomcat on your local machine, you can validate if Tomcat is running the URL: http://localhost:8080
+
+This should show a web page similar to the following.
+![](http://www.vogella.com/tutorials/ApacheTomcat/images/xtomcat_initialpage10.png.pagespeed.ic.RhXBZ1ovUu.png)  
+
+
 
