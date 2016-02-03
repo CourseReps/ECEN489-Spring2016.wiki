@@ -50,5 +50,47 @@ The default port for Tomcat is 8080. After starting Tomcat on your local machine
 This should show a web page similar to the following.
 ![](http://www.vogella.com/tutorials/ApacheTomcat/images/xtomcat_initialpage10.png.pagespeed.ic.RhXBZ1ovUu.png)  
 
+##3.4. Admin console
 
+Tomcat provides a webbased adminstration console which can be started via the following link: http://localhost:8080/manager/html
+
+The available users can be found in the tomcat-users.xml file of the Tomcat configuration directory, i.e., the /etc/tomcat/tomcat-users.xml file under Ubuntu.
+
+On Ubuntu the user for the administrator console is not created automatically, you have to add the user entry manually to the /etc/tomcat7/tomcat-users.xml . The following listing gives an example for a user. To get more information try to login and see the resulting error message. Once you entered a user and a password, restart the Tomcat server to ensure your new users is activated.
+
+<role rolename="manager-gui" />
+<user username="tomcat" password="s3cret" roles="manager-gui" /> 
+The default user for the Tomcat administration console under Windows is admin with the admin password.
+
+##3.5. Deployment
+
+The standard deployment format for webapplications is a .war file. If you create a war application just put this application into the webapps folder. The next time tomcat starts it will unpack the war and make the application available.
+
+Web applications may require external libraries. Typically, web application contain their own libraries but if you want to make certain libraries available for all applications you can put them into the folder "lib" and a subfolder below "lib". These libraries are then available for all web applications.
+
+#4. Developing Java web applications
+
+After going through the setup you probably want to learn how to develop servlets and JSP on installation directory. Please see Servlets and JSP development - Tutorial
+
+#5. Tomcat as HTTP Server
+
+contains also a HTTP connector which can be used to serve static HTML pages. The standard directory which will be served is below the Tomcat webapps/ROOT below the installation directory. Place static content into this directory.
+
+To allow directory browsing via Apache Tomcat change the listings parameter in the file conf/web.xml from false to true.
+```javascript
+<servlet>
+        <servlet-name>default</servlet-name>
+        <servlet-class>org.apache.catalina.servlets.DefaultServlet</servlet-class>
+        <init-param>
+            <param-name>debug</param-name>
+            <param-value>0</param-value>
+        </init-param>
+        <init-param>
+            <param-name>listings</param-name>
+            <param-value>true</param-value>
+        </init-param>
+        <load-on-startup>1</load-on-startup>
+    </servlet> 
+
+```
 
