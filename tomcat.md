@@ -8,6 +8,8 @@ Apache Tomcat also provides by default a HTTP connector on port 8080, i.e., Tomc
 
 For Ubuntu you can install Tomcat via the following commands.
 
+```javascript
+
 sudo apt-get install tomcat7
 
  
@@ -18,7 +20,8 @@ sudo apt-get install tomcat7-docs
 
  
 sudo apt-get install tomcat7-examples 
-
+ 
+```
  
 ##2.2. Windows
 
