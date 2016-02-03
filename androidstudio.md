@@ -58,7 +58,7 @@ Declaring Components
 
 The primary task of the manifest is to inform the system about the app's components. For example, a manifest file can declare an activity as follows:
 
-<?xml version="1.0" encoding="utf-8"?>
+#<?xml version="1.0" encoding="utf-8"?>
 <manifest ... >
     <application android:icon="@drawable/app_icon.png" ... >
         <activity android:name="com.example.project.ExampleActivity"
@@ -66,7 +66,8 @@ The primary task of the manifest is to inform the system about the app's compone
         </activity>
         ...
     </application> 
-</manifest>
+</manifest>#
+
 In the <application> element, the android:icon attribute points to resources for an icon that identifies the app.
 In the <activity> element, the android:name attribute specifies the fully qualified class name of the Activity subclass and the android:label attributes specifies a string to use as the user-visible label for the activity.
 
