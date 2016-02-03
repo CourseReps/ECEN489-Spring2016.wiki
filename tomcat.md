@@ -136,3 +136,6 @@ To allow directory browsing via Apache Tomcat change the listings parameter in t
 
 #7 First Program on apache tomcat
 [tutorial](http://www.tutorialspoint.com/articles/run-your-first-jsp-program-in-apache-tomcat-server)
+
+
+ [examples] (http://localhost:8080/examples/servlets/)
