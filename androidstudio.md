@@ -1,4 +1,4 @@
-###Android Studio 
+#Android Studio 
 
 The official IDE for Android Application development is based on IntelliJ IDEA. Additional features found in this IDE include (not limited to):
 
@@ -16,7 +16,7 @@ Download Android Studio and install any additional packages from the SDK manager
 
 ##Android Studio Tour
 
-#Android Project Structure
+##Android Project Structure
 
 Your App has two main entities:
 
@@ -44,7 +44,7 @@ Services
 Content Providers
 Broadcast Receivers
 
-### The Manifest File
+## The Manifest File
 
 Before the system can start an any app component, the system must know that component exists by reading the app's AndroidManifest.xml file. Your app must declare all its components in this file, which must be at the root of the app project directory.
 
@@ -111,7 +111,7 @@ android:minSdkVersion="7" android:targetSdkVersion="19" />
 </manifest>
 Now, devices that do not have a camera and have and Android API lower than 7 cannot install your app.
 
-Testing
+##Testing
 
 Can utilize a virtual device from the AVD manager
 Can use an android device
