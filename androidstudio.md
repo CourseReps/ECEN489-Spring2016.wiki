@@ -138,6 +138,12 @@ https://www.youtube.com/watch?v=nBD4xhH5vIE
 
 https://www.youtube.com/watch?v=ugWu3gyte4I
 
+#Mac OSX Setup - Very helpful for env variables.
+
+Be sure to change the path they list to the version of jdk you have installed.
+
+http://tools.android.com/tech-docs/configuration/osx-jdk
+
 #Mac OSX Homebrew Setup
 
 https://gist.github.com/patrickhammond/4ddbe49a67e5eb1b9c03
