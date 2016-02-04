@@ -26,7 +26,7 @@ How you want your app to look
 Android Studio has a distinct way of managing these two entities. One are your JAVA files, the other are your XML files.
 
 
-Java
+###Java
 Can be found under the src/main/java directory
 Controls the intent of an activity
 
@@ -86,21 +86,22 @@ You can declare an intent filter for your component by adding an <intent-filter>
 
 For example, if you built an email app with an activity for composing a new email, you can declare an intent filter to respond to "send" intents (in order to send a new email) like this:
 
-<manifest ... >
-    ...
-    <application ... >
-        <activity android:name="com.example.project.ComposeEmailActivity">
-            <intent-filter>
-                <action android:name="android.intent.action.SEND" />
-                <data android:type="*/*" />
-                <category android:name="android.intent.category.DEFAULT" />
-            </intent-filter>
-        </activity>
-    </application>
-</manifest>
+    <manifest ... >
+        ...
+        <application ... >
+            <activity android:name="com.example.project.ComposeEmailActivity">
+                <intent-filter>
+                    <action android:name="android.intent.action.SEND" />
+                    <data android:type="*/*" />
+                    <category android:name="android.intent.category.DEFAULT" />
+                </intent-filter>
+            </activity>
+        </application>
+    </manifest>
+
 Then, if another app creates an intent withe ACTION_SEND action and pass it to startActivity(), the system may start your activity so the user can draft and send an email.
 
-Declaring app requirements
+##Declaring app requirements
 
 Try to clearly define what features are needed by your app by declaring it in the manifest file. That way devices that lack a certain feature cannot install your app. For example, if your app requires a camera and uses APIs introduced in API level 7, you should declare these as requirements in your manifest file:
 
@@ -129,6 +130,16 @@ Application Fundamentals|Android
 Status API Training Shop Blog About Pricing
 © 2016 GitHub, Inc. Terms Privacy Security Contact Help
 
+#Windows Setup
+
+https://www.youtube.com/watch?v=nBD4xhH5vIE
+
+#Android Development
+
+https://www.youtube.com/watch?v=ugWu3gyte4I
+
 #Mac OSX Homebrew Setup
 
 https://gist.github.com/patrickhammond/4ddbe49a67e5eb1b9c03
+
+A lot used from the Spring 2015 session.
