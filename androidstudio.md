@@ -2,11 +2,12 @@
 
 The official IDE for Android Application development is based on IntelliJ IDEA. Additional features found in this IDE include (not limited to):
 
-Gradle-based build system
-Code Templates
-Layout Editor that supports drag and drop theme editing
-Pro Guard (app-signing capabilities)
-Download Information
+* Gradle-based build system
+* Code Templates
+* Layout Editor that supports drag and drop theme editing
+* Pro Guard (app-signing capabilities)
+
+##Download Information
 
 Make sure your computer has the latest Java SE (JDK) installed.
 
@@ -58,15 +59,15 @@ Declaring Components
 
 The primary task of the manifest is to inform the system about the app's components. For example, a manifest file can declare an activity as follows:
 
-#<?xml version="1.0" encoding="utf-8"?>
-<manifest ... >
-    <application android:icon="@drawable/app_icon.png" ... >
-        <activity android:name="com.example.project.ExampleActivity"
-                  android:label="@string/example_label" ... >
-        </activity>
-        ...
-    </application> 
-</manifest>#
+    <?xml version="1.0" encoding="utf-8"?>
+    <manifest ... >
+        <application android:icon="@drawable/app_icon.png" ... >
+            <activity android:name="com.example.project.ExampleActivity"
+                      android:label="@string/example_label" ... >
+            </activity>
+            ...
+        </application> 
+    </manifest>
 
 In the <application> element, the android:icon attribute points to resources for an icon that identifies the app.
 In the <activity> element, the android:name attribute specifies the fully qualified class name of the Activity subclass and the android:label attributes specifies a string to use as the user-visible label for the activity.
