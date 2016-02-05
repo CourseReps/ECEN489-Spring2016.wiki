@@ -34,4 +34,5 @@ The Application Framework layer provides many higher-level services to applicati
 
 ## Application layer
 The applications are at the topmost layer of the Android stack. An average user of the Android device would mostly interact with this layer (for basic functions, such as making phone calls, accessing the Web browser etc.). The layers further down are accessed mostly by developers, programmers and the likes.
+
 ![](https://github.com/leoyyx2009/leoyyx2009.github.com/blob/master/Best-10-Apps-to-Customize-Your-Android-Phone.png)
