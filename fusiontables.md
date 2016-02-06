@@ -102,9 +102,13 @@ Regardless of which you use, the URI starts with: "https://www.googleapis.com/fu
 
 Format: https://www.googleapis.com/fusiontables/v2/resourceID?parameters
 
+![](ECEN489-Spring2016/Students/efc322/ImagesForTutorial/BasicOperations1.png)
+
 * Using SQL for rows 
 
 Format: https://www.googleapis.com/fusiontables/v2/query?sql=query, where query is a valid SQL query. 
+
+![](ECEN489-Spring2016/Students/efc322/ImagesForTutorial/BasicOperations2.png)
 
 **Details on Syntax in Fusion Tables:** 
 
