@@ -72,7 +72,7 @@ If the request doesn't require authorization (such as a request for public data)
 
 So, [OAuth 2.0 token](https://developers.google.com/identity/protocols/OAuth2) works in both cases. Let's use the token!
 
-To get an OAuth 2.0 token:
+To get an OAuth 2.0 token(https://developers.google.com/fusiontables/docs/v2/using#auth):
 
 1. Login your Google Account(Better NOT be your A&M account).
 
@@ -116,7 +116,9 @@ Format: https://www.googleapis.com/fusiontables/v2/query?sql=query, where query 
 
 Basic Operations: https://developers.google.com/fusiontables/docs/v2/getting_started#background-operations
 
-Basic Operations in details: https://developers.google.com/fusiontables/docs/v2/using#WorkingTables
+Basic Operations in detail: https://developers.google.com/fusiontables/docs/v2/using#WorkingTables
+
+References: https://developers.google.com/fusiontables/docs/v2/reference/
 
 # Useful Links
 
