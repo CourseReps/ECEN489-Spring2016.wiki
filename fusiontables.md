@@ -92,7 +92,7 @@ To get an OAuth 2.0 token:
 
 * For an Android App: There is [an additional step for an Android App](https://support.google.com/cloud/answer/6158849?hl=en#android): Getting your SHA-1 fingerprint.
 
-### Learning the basics about using Fusion Tables API
+### Learning the basic syntax
 
 The Google Fusion Tables API v2.0 supports these approaches to sending requests to the Fusion Tables server:
 
@@ -120,6 +120,8 @@ More on the Syntax used in Fusion Tables:
 
 [OAuth 2.0 token](https://developers.google.com/identity/protocols/OAuth2)
 
-
-
 [Getting a client ID for an Android App](https://support.google.com/cloud/answer/6158849?hl=en#android)
+
+[Fusion Tables API Guidance](https://developers.google.com/fusiontables/?csw=1)
+
+[Fusion Tables API in Java](https://developers.google.com/api-client-library/java/apis/fusiontables/v2)
