@@ -92,6 +92,8 @@ To get an OAuth 2.0 token(https://developers.google.com/fusiontables/docs/v2/usi
 
 * For an Android App: There is [an additional step for an Android App](https://support.google.com/cloud/answer/6158849?hl=en#android): Getting your SHA-1 fingerprint.
 
+### Using Fusion Tables in Java
+
 ### Learning the basic syntax
 
 First, it's necessary to know the basic concepts in Fusion Tables: https://developers.google.com/fusiontables/docs/v2/getting_started#background-operations
