@@ -112,7 +112,11 @@ Format: https://www.googleapis.com/fusiontables/v2/query?sql=query, where query 
 
 ![](https://github.com/CourseReps/ECEN489-Spring2016/blob/master/Students/efc322/ImagesForTutorial/BasicOperations2.png)
 
-**Details on Syntax in Fusion Tables:** https://developers.google.com/fusiontables/docs/v2/using#WorkingTables
+**Details on Syntax in Fusion Tables:** 
+
+Basic Operations: https://developers.google.com/fusiontables/docs/v2/getting_started#background-operations
+
+Basic Operations in details: https://developers.google.com/fusiontables/docs/v2/using#WorkingTables
 
 # Useful Links
 
