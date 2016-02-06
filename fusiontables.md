@@ -94,6 +94,8 @@ To get an OAuth 2.0 token:
 
 ### Learning the basic syntax
 
+First, it's necessary to know the basic concepts in Fusion Tables: https://developers.google.com/fusiontables/docs/v2/getting_started#background-operations
+
 The Google Fusion Tables API v2.0 supports these approaches to sending requests to the Fusion Tables server:
 
 Regardless of which you use, the URI starts with: "https://www.googleapis.com/fusiontables/v2"
