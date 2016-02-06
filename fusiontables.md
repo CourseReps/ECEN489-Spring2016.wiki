@@ -90,6 +90,18 @@ To get an OAuth 2.0 token:
 
 * For a Java App: Choose the type "Other", and type in a name for the project. Click on "Create".
 
-* For an Android App:
+* For an Android App: There is [an additional step for an Android App](https://support.google.com/cloud/answer/6158849?hl=en#android):
 
-1. 
+
+
+# Useful Links
+
+[Help Page for Fusion Tables](https://support.google.com/fusiontables/?hl=en#topic=1652595)
+
+[Fusion Tables Public Data](https://research.google.com/tables?corpus=fusion&hl=en)
+
+[Google Developers Console](https://console.developers.google.com/)
+
+[OAuth 2.0 token](https://developers.google.com/identity/protocols/OAuth2)
+
+[Getting a client ID for an Android App](https://support.google.com/cloud/answer/6158849?hl=en#android)
