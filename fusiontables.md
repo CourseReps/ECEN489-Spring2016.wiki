@@ -106,9 +106,7 @@ Format: https://www.googleapis.com/fusiontables/v2/resourceID?parameters
 
 Format: https://www.googleapis.com/fusiontables/v2/query?sql=query, where query is a valid SQL query. 
 
-**More on the Syntax in Fusion Tables:**
-
-
+**Details on Syntax in Fusion Tables:** 
 
 # Useful Links
 
