@@ -11,7 +11,7 @@ You can have a basic ideas about Fusion Tables Here: [Help Page for Fusion Table
 
 Basically, Fusion Tables allows you to:
 * Find public data
-* Import your own data
+* Import your own data(CSV, KML, ODS, XLS, or Google Spreadsheets)
 * Manage your data
 * Visualize your data
 * Merge two tables
@@ -94,6 +94,7 @@ To get an OAuth 2.0 token:
 
 
 
+
 # Useful Links
 
 [Help Page for Fusion Tables](https://support.google.com/fusiontables/?hl=en#topic=1652595)
@@ -103,5 +104,7 @@ To get an OAuth 2.0 token:
 [Google Developers Console](https://console.developers.google.com/)
 
 [OAuth 2.0 token](https://developers.google.com/identity/protocols/OAuth2)
+
+
 
 [Getting a client ID for an Android App](https://support.google.com/cloud/answer/6158849?hl=en#android)
