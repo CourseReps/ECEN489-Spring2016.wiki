@@ -92,6 +92,21 @@ To get an OAuth 2.0 token:
 
 * For an Android App: There is [an additional step for an Android App](https://support.google.com/cloud/answer/6158849?hl=en#android): Getting your SHA-1 fingerprint.
 
+### Learning the basics about using Fusion Tables API
+
+The Google Fusion Tables API v2.0 supports these approaches to sending requests to the Fusion Tables server:
+
+Regardless of which you use, the URI starts with: "https://www.googleapis.com/fusiontables/v2"
+
+* Using REST for tables, columns, styles, and templates
+
+Format: https://www.googleapis.com/fusiontables/v2/resourceID?parameters
+
+* Using SQL for rows 
+
+Format: https://www.googleapis.com/fusiontables/v2/query?sql=query, where query is a valid SQL query. 
+
+More on the Syntax used in Fusion Tables:
 
 
 
