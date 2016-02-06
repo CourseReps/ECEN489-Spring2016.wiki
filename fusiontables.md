@@ -57,3 +57,39 @@ Example: [Starbucks Locations](https://www.google.com/fusiontables/DataSource?do
 2. Add a new visualization style
 
 3. Merge two tables or Create a View(A subset of a table)
+
+## For Programmers:
+
+It takes several steps to create a project, and interact with Fusion Tables in Java.
+
+### Acquiring and using a client ID
+
+Every request your application sends to the Fusion Tables API needs to identify your application to Google.
+
+If the request requires authorization (such as a request for an individual's private data), then the application must provide an OAuth 2.0 token with the request. 
+
+If the request doesn't require authorization (such as a request for public data), then the application must provide either the API key or an OAuth 2.0 token, or both—whatever option is most convenient for you.
+
+So, [OAuth 2.0 token](https://developers.google.com/identity/protocols/OAuth2) works in both cases. Let's use the token!
+
+To get an OAuth 2.0 token:
+
+1. Login your Google Account(Better NOT be your A&M account).
+
+2. Go to the [Google Developers Console](https://console.developers.google.com/).
+
+3. In the top bar, Click on "Select a project". Then, in the dropdown menu, click on "Create a project...". Type in the project name, and create a project.
+
+4. Now, in the dashboard, click on the section "Use Google APIs". Then, in the left sidebar, choose "Overview". Then, search for "Fusion Tables". Select the only result, and click on "Enable API".
+
+5. In the left sidebar, choose "Credentials". Then, in the menu on the top, choose "OAuth consent screen". Type in your email address and the name of the project. Scroll down to the bottom and click on "Save".
+
+6. Now, in the top menu, choose "Credentials". Click on "New Credentials". In the dropdown menu, choose "OAuth Client ID". 
+
+7. What to do next depends on the application type:
+
+* For a Java App: Choose the type "Other", and type in a name for the project. Click on "Create".
+
+* For an Android App:
+
+1. 
