@@ -22,7 +22,7 @@ Example: [Starbucks Locations](https://www.google.com/fusiontables/DataSource?do
 
 ### Creating A Fusion Table
 
-1. Log in your google account(Better NOT be your A&M account). 
+1. Log in your google account. 
 
 2. Open your Google Drive.
 
@@ -66,9 +66,9 @@ It takes several steps to create a project, and interact with Fusion Tables in J
 
 Every request your application sends to the Fusion Tables API needs to identify your application to Google.
 
-If the request requires authorization (such as a request for an individual's private data), then the application must provide an OAuth 2.0 token with the request. 
+If the request requires authorization (such as a request for an individual's private data), then the application must provide an **_OAuth 2.0 token_** with the request. 
 
-If the request doesn't require authorization (such as a request for public data), then the application must provide either the API key or an OAuth 2.0 token, or both—whatever option is most convenient for you.
+If the request doesn't require authorization (such as a request for public data), then the application must provide **_either the API key or an OAuth 2.0 token_**, or both—whatever option is most convenient for you.
 
 So, [OAuth 2.0 token](https://developers.google.com/identity/protocols/OAuth2) works in both cases. Let's use the token!
 
