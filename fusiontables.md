@@ -114,7 +114,7 @@ Finally, download the Client ID JSON object(Click on the downward arrow on the r
 
 * You should be good to go now. Try the sample code(which is in my folder, `efc322`, in the course repository), or learn the syntax of Fusion Tables(as introduced in the coming part of this tutorial) and write your own code!
 
-NOTE: If you decide to run the sample code first, you need to modify the name of your client ID JSON object file, and make sure a Fusion Table with the proper columns has been created in your Google Drive.
+NOTE: If you decide to run the sample code first, you need to modify the name of your client ID JSON object file, and make sure a Fusion Table with a proper name has been created in your Google Drive.
 
 ### Learning the basic syntax
 First, it's necessary to know the basic concepts in Fusion Tables: https://developers.google.com/fusiontables/docs/v2/getting_started#background-concepts
