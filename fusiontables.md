@@ -100,6 +100,8 @@ To get your SHA-1 fingerprint: http://www.truiton.com/2015/04/obtaining-sha1-fin
 
 First, download the  Fusion Tables API(version 2) Client Library for Java from: https://developers.google.com/api-client-library/java/apis/fusiontables/v2
 
+
+
 ### Learning the basic syntax
 First, it's necessary to know the basic concepts in Fusion Tables: https://developers.google.com/fusiontables/docs/v2/getting_started#background-concepts
 
