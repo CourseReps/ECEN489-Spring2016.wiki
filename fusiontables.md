@@ -117,7 +117,7 @@ Check some Examples here: https://developers.google.com/fusiontables/docs/v2/get
 
 * Using SQL for rows 
 
-Format: www.googleapis.com/fusiontables/v2/query?sql=query, where query is a valid SQL query. 
+Format:>  www.googleapis.com/fusiontables/v2/query?sql=query, where query is a valid SQL query. 
 
 Check some examples here: https://developers.google.com/fusiontables/docs/v2/getting_started#SQL
 
