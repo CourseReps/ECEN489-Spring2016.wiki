@@ -100,13 +100,15 @@ Finally, download the Client ID JSON object(Click on the downward arrow on the r
 
 ### Using Fusion Tables in a Java project
 
-1. download the  Fusion Tables API(version 2) Client Library for Java from: https://developers.google.com/api-client-library/java/apis/fusiontables/v2. In this zip file, The **libs** folder contains all the of the globally applicable dependencies you might need across all application types.
+1. download the  Fusion Tables API(version 2) Client Library for Java from https://developers.google.com/api-client-library/java/apis/fusiontables/v2. In this zip file, The **libs** folder contains all the of the globally applicable dependencies you might need across all application types.
 
-2. Create a new project in IntelliJ. Import the jar files in **libs** folder to your project, as we did in JDBC(https://stackoverflow.com/questions/1051640/correct-way-to-add-external-jars-lib-jar-to-an-intellij-idea-project). Also, import the jar file `google-api-services-fusiontables-v2-rev5-1.21.0.jar` in the zip file to your project.
+2. Create a new project in IntelliJ. Import the jar files in **libs** folder to your project, as we did in JDBC(https://stackoverflow.com/questions/1051640/correct-way-to-add-external-jars-lib-jar-to-an-intellij-idea-project). Additionally, import the jar file `google-api-services-fusiontables-v2-rev5-1.21.0.jar` in the zip file to your project.
 
 3. Add the Client ID JSON object(which is downloaded in the previous step) to the .src folder of your project.
 
-4. You should be good to go now. Try the sample code, or learn the syntax of Fusion Tables(as introduced in the coming part of this tutorial) and write your own code!
+4. You should be good to go now. Try the sample code(which is in my folder, `efc322`, in the course repository), or learn the syntax of Fusion Tables(as introduced in the coming part of this tutorial) and write your own code!
+
+NOTE: If you decide to run the sample code first, you need to modify the name of your client ID JSON object file, and make sure a Fusion Table with the correct name has been created in your Google Drive.
 
 ### Learning the basic syntax
 First, it's necessary to know the basic concepts in Fusion Tables: https://developers.google.com/fusiontables/docs/v2/getting_started#background-concepts
