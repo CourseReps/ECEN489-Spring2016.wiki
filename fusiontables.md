@@ -96,6 +96,8 @@ To get your package name: https://help.tune.com/marketing-console/finding-your-a
 
 To get your SHA-1 fingerprint: http://www.truiton.com/2015/04/obtaining-sha1-fingerprint-android-keystore/
 
+8. Download the JSON object(Click on the downward arrow on the right).
+
 ### Using Fusion Tables in a Java project
 
 1. download the  Fusion Tables API(version 2) Client Library for Java from: https://developers.google.com/api-client-library/java/apis/fusiontables/v2. In this zip file, The **libs** folder contains all the of the globally applicable dependencies you might need across all application types.
