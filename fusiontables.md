@@ -98,7 +98,7 @@ To get your SHA-1 fingerprint: http://www.truiton.com/2015/04/obtaining-sha1-fin
 
 Finally, download the Client ID JSON object(Click on the downward arrow on the right).
 
-### Using Fusion Tables in a Java project
+### Creating a Java project for Fusion Tables
 
 * Download the  Fusion Tables API(version 2) Client Library for Java from https://developers.google.com/api-client-library/java/apis/fusiontables/v2. In this zip file, The **libs** folder contains all the of the globally applicable dependencies you might need across all application types.
 
@@ -106,20 +106,27 @@ Finally, download the Client ID JSON object(Click on the downward arrow on the r
 
 1. Add the **libs** folder to your project. 
 
-2. Add the jar file `google-api-services-fusiontables-v2-rev5-1.21.0.jar` in the zip file to your project.
+2. Add the jar file `google-api-services-fusiontables-v2-rev5-1.21.0.jar` (which can be found in the zip file) to your project.
 
 3. Add `servlet-api` JAR to your project. Downloading Link: https://drive.google.com/file/d/0B8nAMK2N4ng_bS1ROXNfekpxaFk/view. This is to launch a web page which allows the client to authenticate and allow changes to be made to the client Fusion Table.
 
 * Add the Client ID JSON object(which is downloaded in the previous step) to the .src folder of your project.
 
-* You should be good to go now. Try the sample code(which is in my folder, `efc322`, in the course repository), or learn the syntax of Fusion Tables(as introduced in the coming part of this tutorial) and write your own code!
+* You should be good to go now. Try the sample code(which is in my folder, `efc322`, in the course repository), or learn the Fusion Tables API and write your own code!
 
 NOTE: If you decide to run the sample code first, you need to modify the name of your client ID JSON object file, and make sure a Fusion Table with a proper name has been created in your Google Drive.
 
-### Learning the basic syntax
+### Using the Fusion Tables APIs
 First, it's necessary to know the basic concepts in Fusion Tables: https://developers.google.com/fusiontables/docs/v2/getting_started#background-concepts
 
+#### :
+
+
+
+#### Principles of Fusion Tables Requests:
+
 The Google Fusion Tables API v2.0 uses the verbs from HTTP protocol to send data requests to Google Server(Regardless of which you use, the URI starts with: `"https://www.googleapis.com/fusiontables/v2"`):
+
 
 * Using [REST](https://en.wikipedia.org/wiki/Representational_state_transfer) for tables, columns, styles, and templates
 
@@ -160,3 +167,6 @@ References: https://developers.google.com/fusiontables/docs/v2/reference/
 [Fusion Tables API Guidance](https://developers.google.com/fusiontables/?csw=1)
 
 [Fusion Tables API in Java](https://developers.google.com/api-client-library/java/apis/fusiontables/v2)
+
+[References-Fusion Tables Java API](https://developers.google.com/resources/api-libraries/documentation/fusiontables/v2/java/latest/)
+
