@@ -98,6 +98,8 @@ https://support.google.com/cloud/answer/6158849?hl=en#android
 
 ### Using Fusion Tables in a Java project
 
+First, download the  Fusion Tables API(version 2) Client Library for Java from: https://developers.google.com/api-client-library/java/apis/fusiontables/v2
+
 ### Learning the basic syntax
 First, it's necessary to know the basic concepts in Fusion Tables: https://developers.google.com/fusiontables/docs/v2/getting_started#background-concepts
 
