@@ -119,6 +119,8 @@ Check some Examples here: https://developers.google.com/fusiontables/docs/v2/get
 
 Format: www.googleapis.com/fusiontables/v2/query?sql=query, where query is a valid SQL query. 
 
+Check some examples here: https://developers.google.com/fusiontables/docs/v2/getting_started#SQL
+
 ![](https://github.com/CourseReps/ECEN489-Spring2016/blob/master/Students/efc322/ImagesForTutorial/BasicOperations2.png)
 
 **Details on Syntax in Fusion Tables:** 
