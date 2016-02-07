@@ -103,9 +103,7 @@ First, download the  Fusion Tables API(version 2) Client Library for Java from: 
 ### Learning the basic syntax
 First, it's necessary to know the basic concepts in Fusion Tables: https://developers.google.com/fusiontables/docs/v2/getting_started#background-concepts
 
-The Google Fusion Tables API v2.0 supports these approaches to sending requests to the Fusion Tables server:
-
-Regardless of which you use, the URI starts with: `"https://www.googleapis.com/fusiontables/v2"`
+The Google Fusion Tables API v2.0 uses the verbs from HTTP protocol to send data requests to Google Server(Regardless of which you use, the URI starts with: `"https://www.googleapis.com/fusiontables/v2"`):
 
 * Using [REST](https://en.wikipedia.org/wiki/Representational_state_transfer) for tables, columns, styles, and templates
 
