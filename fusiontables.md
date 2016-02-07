@@ -102,7 +102,7 @@ The Google Fusion Tables API v2.0 supports these approaches to sending requests 
 
 Regardless of which you use, the URI starts with: "https://www.googleapis.com/fusiontables/v2"
 
-* Using REST for tables, columns, styles, and templates
+* Using [REST](https://en.wikipedia.org/wiki/Representational_state_transfer) for tables, columns, styles, and templates
 
 Format: https://www.googleapis.com/fusiontables/v2/resourceID?parameters
 
