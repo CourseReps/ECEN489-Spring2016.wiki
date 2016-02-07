@@ -90,7 +90,9 @@ To get an OAuth 2.0 token(https://developers.google.com/fusiontables/docs/v2/usi
 
 * For a Java App: Choose the type "Other", and type in a name for the project. Click on "Create".
 
-* For an Android App: There is [an additional step for an Android App](https://support.google.com/cloud/answer/6158849?hl=en#android): Getting your SHA-1 fingerprint.
+* For an Android App: There is an additional step: Getting your [package name](https://developer.android.com/guide/topics/manifest/manifest-element.html#package) and SHA-1 fingerprint.
+https://developers.google.com/fusiontables/docs/v2/using#installed-applications
+https://support.google.com/cloud/answer/6158849?hl=en#android
 
 ### Using Fusion Tables in a Java project
 
