@@ -111,21 +111,7 @@ Regardless of which you use, the URI starts with: "https://www.googleapis.com/fu
 
 Format: https://www.googleapis.com/fusiontables/v2/resourceID?parameters
 
-Examples:
-
-https://www.googleapis.com/fusiontables/v2/tables/tableId
-
-https://www.googleapis.com/fusiontables/v2/tables/tableId/columns
-
-https://www.googleapis.com/fusiontables/v2/tables/tableId/columns/columnId
-
-https://www.googleapis.com/fusiontables/v2/tables/tableId/templates
-
-https://www.googleapis.com/fusiontables/v2/tables/tableId/templates/templateId
-
-https://www.googleapis.com/fusiontables/v2/tables/tableId/styles
-
-https://www.googleapis.com/fusiontables/v2/tables/tableId/styles/styleId
+Check some Examples here: https://developers.google.com/fusiontables/docs/v2/getting_started#REST
 
 ![](https://github.com/CourseReps/ECEN489-Spring2016/blob/master/Students/efc322/ImagesForTutorial/BasicOperations1.png)
 
