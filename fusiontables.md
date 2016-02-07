@@ -100,7 +100,7 @@ https://support.google.com/cloud/answer/6158849?hl=en#android
 
 ### Learning the basic syntax
 
-First, it's necessary to know the basic concepts in Fusion Tables: https://developers.google.com/fusiontables/docs/v2/getting_started#background-operations
+First, it's necessary to know the basic concepts in Fusion Tables: https://developers.google.com/fusiontables/docs/v2/getting_started#background-concepts
 
 The Google Fusion Tables API v2.0 supports these approaches to sending requests to the Fusion Tables server:
 
