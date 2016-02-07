@@ -38,7 +38,7 @@ Example: [Starbucks Locations](https://www.google.com/fusiontables/DataSource?do
 
 * Table ID(Unique ID number of a table)
 
-1. On the top bar of a table, click on "file->about this table"
+1. In the menu, click on "file->about this table"
 
 2. The last entry is the table ID.
 
@@ -48,7 +48,7 @@ Example: [Starbucks Locations](https://www.google.com/fusiontables/DataSource?do
 
 2. By default, a table is private at first-only the creator can access this table. To invite more editors,  Type in the names or email addresses to be invited. 
 
-3. To change the access settings, below "Who can access", click on "change...". 
+3. To change the access settings, click on "change..." below "Who can access". 
 
 * Table Management
 
@@ -80,7 +80,7 @@ To get an OAuth 2.0 token(https://developers.google.com/fusiontables/docs/v2/usi
 
 3. In the top bar, Click on "Select a project". Then, in the dropdown menu, click on "Create a project...". Type in the project name, and create a project.
 
-4. Now, in the dashboard, click on the section "Use Google APIs". Then, in the left sidebar, choose "Overview". Then, search for "Fusion Tables". Select the only result, and click on "Enable API".
+4. Now, in the dashboard, click on the box "Use Google APIs". Then, in the left sidebar, choose "Overview". Then, search for "Fusion Tables". Select the only result, and click on "Enable API".
 
 5. In the left sidebar, choose "Credentials". Then, in the menu on the top, choose "OAuth consent screen". Type in your email address and the name of the project. Scroll down to the bottom and click on "Save".
 
@@ -99,7 +99,6 @@ https://support.google.com/cloud/answer/6158849?hl=en#android
 ### Using Fusion Tables in a Java project
 
 ### Learning the basic syntax
-
 First, it's necessary to know the basic concepts in Fusion Tables: https://developers.google.com/fusiontables/docs/v2/getting_started#background-concepts
 
 The Google Fusion Tables API v2.0 supports these approaches to sending requests to the Fusion Tables server:
