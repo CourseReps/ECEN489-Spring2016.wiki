@@ -92,9 +92,9 @@ To get an OAuth 2.0 token(https://developers.google.com/fusiontables/docs/v2/usi
 
 * For an Android App: There is an additional step: Getting your [package name](https://developer.android.com/guide/topics/manifest/manifest-element.html#package) and SHA-1 fingerprint.
 
-https://developers.google.com/fusiontables/docs/v2/using#installed-applications
+To get your package name: https://help.tune.com/marketing-console/finding-your-apps-package-name/
 
-https://support.google.com/cloud/answer/6158849?hl=en#android
+To get your SHA-1 fingerprint: http://www.truiton.com/2015/04/obtaining-sha1-fingerprint-android-keystore/
 
 ### Using Fusion Tables in a Java project
 
