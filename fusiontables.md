@@ -131,7 +131,7 @@ https://www.googleapis.com/fusiontables/v2/tables/tableId/styles/styleId
 
 * Using SQL for rows 
 
-Format: https://www.googleapis.com/fusiontables/v2/query?sql=query, where query is a valid SQL query. 
+Format: www.googleapis.com/fusiontables/v2/query?sql=query, where query is a valid SQL query. 
 
 ![](https://github.com/CourseReps/ECEN489-Spring2016/blob/master/Students/efc322/ImagesForTutorial/BasicOperations2.png)
 
