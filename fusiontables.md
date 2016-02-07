@@ -118,7 +118,7 @@ Format: https://www.googleapis.com/fusiontables/v2/query?sql=query, where query 
 
 Basic Operations: https://developers.google.com/fusiontables/docs/v2/getting_started#background-operations
 
-Basic Operations in detail: https://developers.google.com/fusiontables/docs/v2/using#WorkingTables
+More Details on the Basic Operations: https://developers.google.com/fusiontables/docs/v2/using#WorkingTables
 
 References: https://developers.google.com/fusiontables/docs/v2/reference/
 
