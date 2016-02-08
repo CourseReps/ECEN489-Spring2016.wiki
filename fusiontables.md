@@ -112,7 +112,7 @@ Finally, download the Client ID JSON object(Click on the downward arrow on the r
 
 * Add the Client ID JSON object(which is downloaded in the previous step) to the .src folder of your project.
 
-* You should be good to go now. Try the sample code(which is in my folder, `efc322`, in the course repository), or learn the Fusion Tables API and write your own code!
+* You should be good to go now. Try the [sample code](https://github.com/CourseReps/ECEN489-Spring2016/tree/master/Students/efc322/Sample_Code_For_Fusion_Tables)(which is in my folder, `efc322`, in the course repository), or learn the Fusion Tables API and write your own code!
 
 NOTE: If you decide to run the sample code first, you need to modify the name of your client ID JSON object file, and make sure a Fusion Table with a proper name has been created in your Google Drive.
 
