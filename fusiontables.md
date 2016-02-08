@@ -119,11 +119,13 @@ NOTE: If you decide to run the sample code first, you need to modify the name of
 ### Using the Fusion Tables APIs
 First, it's necessary to know the basic concepts in Fusion Tables: https://developers.google.com/fusiontables/docs/v2/getting_started#background-concepts
 
-#### :
+#### [Basic Steps](https://developers.google.com/identity/protocols/OAuth2#basicsteps):
 
 
 
-#### Principles of Fusion Tables Requests:
+For more details on the functions and classes associated with Fusion Tables: https://developers.google.com/resources/api-libraries/documentation/fusiontables/v2/java/latest/
+
+#### How Fusion Tables Requests are sent to Google Server:
 
 The Google Fusion Tables API v2.0 uses the verbs from HTTP protocol to send data requests to Google Server(Regardless of which you use, the URI starts with: `"https://www.googleapis.com/fusiontables/v2"`):
 
