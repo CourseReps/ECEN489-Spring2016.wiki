@@ -4,7 +4,8 @@ Doxygen is a tool to generate documentation from annotated source code. It suppo
 ##Documentation outputs:
 There are two main Doxygen outputs. The first is HTML. [Xerces C++ Documentation](https://xerces.apache.org/xerces-c/apiDocs-3/classes.html) is a great example. The second main output is in LaTeX. It will output a .tex file and you will have to compile it yourself. You can also output in RTF, PostScript, hyperlinked PDF, compressed HTML, and Unix man pages.
 
-##Use: If you intend on using Doxygen it is best to start your project with the intent to comment for Doxygen in mind. If however, you have a project already done or you are working with someone else's source code you can configure Doxygen to extract the code structure from undocumented source files. Meaning it can give you a good overall layout and can provide you with dependency graphs, inheritance diagrams, and collaboration diagrams.
+##Use: 
+If you intend on using Doxygen it is best to start your project with the intent to comment for Doxygen in mind. If however, you have a project already done or you are working with someone else's source code you can configure Doxygen to extract the code structure from undocumented source files. Meaning it can give you a good overall layout and can provide you with dependency graphs, inheritance diagrams, and collaboration diagrams.
 
 ---
 
@@ -18,32 +19,32 @@ There are two main Doxygen outputs. The first is HTML. [Xerces C++ Documentation
 
 ##Code example:
 This example is for (C/C++/C#/Objective-C/PHP/Java) if you wish to document another coding language refer to the Doxygen manual linked below
-'''
+```
 /**
   ... text ...
  */
-'''
-'''
+```
+```
 /*!
   ... text ...
  */
-'''
-'''
+```
+```
 ///
 /// ... text ...
 ///
-'''
-'''
+```
+```
 //!
 //!... text ...
 //!
-'''
+```
 Each of these comment block types are valid and are the general use cases. There are a few more options that are easily found in the Doxygen manual.
 
 Within these code blocks you can use many different tools to help describe your code. Doxygen supports Markdown just like the github wiki pages as well as LaTeX support for including formulas and tables. It also supports HTML.
 
 ##Links:
-..*[Download](http://www.stack.nl/~dimitri/doxygen/download.html)
-..*[Manual](http://www.stack.nl/~dimitri/doxygen/manual/index.html)
-..*[Example Outputs](http://www.stack.nl/~dimitri/doxygen/results.html)
+..*[Download](http://www.stack.nl/~dimitri/doxygen/download.html).
+..*[Manual](http://www.stack.nl/~dimitri/doxygen/manual/index.html).
+..*[Example Outputs](http://www.stack.nl/~dimitri/doxygen/results.html).
 
