@@ -44,7 +44,7 @@ Each of these comment block types are valid and are the general use cases. There
 Within these code blocks you can use many different tools to help describe your code. Doxygen supports Markdown just like the github wiki pages as well as LaTeX support for including formulas and tables. It also supports HTML.
 
 ##Links:
-  *[Download](http://www.stack.nl/~dimitri/doxygen/download.html) 
-  *[Manual](http://www.stack.nl/~dimitri/doxygen/manual/index.html) 
-  *[Example Outputs](http://www.stack.nl/~dimitri/doxygen/results.html) 
+   [Download](http://www.stack.nl/~dimitri/doxygen/download.html) 
+   [Manual](http://www.stack.nl/~dimitri/doxygen/manual/index.html) 
+   [Example Outputs](http://www.stack.nl/~dimitri/doxygen/results.html) 
 
