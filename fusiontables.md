@@ -82,11 +82,13 @@ To get an OAuth 2.0 token(https://developers.google.com/fusiontables/docs/v2/usi
 
 4. Now, on the left top corner, click on the 'menu' icon(3 white bars to the left of 'Google Developers Console'). In the dropdown menu, click on 'API manager'.
 
-5. In the left sidebar, choose "Credentials". Then, in the menu on the top, choose the "OAuth consent screen" tag. Type in your email address and the name of the project. Scroll down to the bottom and click on "Save".
+5. In the left sidebar, choose "Overview". Then, choose "Google APIs", search for "Fusion Tables", click on "Enable API".
 
-6. Now, in the top menu, choose "Credentials". Click on "New Credentials". In the dropdown menu, choose "OAuth Client ID". 
+6. In the left sidebar, choose "Credentials". Then, in the menu on the top, choose the "OAuth consent screen" tag. Type in your email address and the name of the project. Scroll down to the bottom and click on "Save".
 
-7. What to do next depends on the application type:
+7. Now, in the top menu, choose "Credentials". Click on "New Credentials". In the dropdown menu, choose "OAuth Client ID". 
+
+8. What to do next depends on the application type:
 
 * For a Java App: Choose the type "Other", and type in a name for the project. Click on "Create".
 
