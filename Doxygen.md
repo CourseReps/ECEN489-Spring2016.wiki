@@ -11,9 +11,11 @@ If you intend on using Doxygen it is best to start your project with the intent 
 
 ##Getting Started
 1. Download: 
+
    [Doxygen Download](http://www.stack.nl/~dimitri/doxygen/download.html) At the download page you need to pick whichever download fits your needs. You can compile it yourself with the source code or you can download a binary distribution for your respective operating system in my case I downloaded Doxygen-1.8.11.dmg for mac.
 
 2. Creating a Config file/Running Doxygen: 
+
    Doxygen can be run in the command line, but for simplicity we will be using the GUI. Run Doxywizard.
 
 
