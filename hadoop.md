@@ -11,9 +11,11 @@ The project includes the following modules:
 - Hadoop YARN: A framework for job scheduling and cluster resource management.
 - Hadoop MapReduce: A YARN-based system for parallel processing of large data sets.
 
-### Getting Started
+# Getting Started
 
 Refer to this link for Setting up a Single Node Cluster: http://hadoop.apache.org/docs/current/hadoop-project-dist/hadoop-common/SingleCluster.html
+
+### Windows/Linux Users
 
 These links assist in installing Hadoop a simple way for Windows, Linux users: 
 
@@ -23,6 +25,8 @@ These links assist in installing Hadoop a simple way for Windows, Linux users:
 Pay close attention to space needed to install the Hortonworks Sandbox on a VMWare (8.7 GB), So if you have time please follow instructions thoroughly given in this link: http://hortonworks.com/products/hortonworks-sandbox/#install
 
 Also look into the tutorials offered on the Hortonworks website as well!
+
+### Mac OSX Users
 
 These links help Mac Users get started with installing Hadoop on their devices, includes additional resources as well.
 
