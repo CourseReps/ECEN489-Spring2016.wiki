@@ -19,3 +19,7 @@ These links assist in installing Hadoop a simple way for Windows, Linux users:
 
 - http://www.hadoopwizard.com/install-hadoop-on-windows-in-3-easy-steps-for-hortonworks-sandbox-tutorial/ 
 - http://www.hadoopwizard.com/how-to-install-vmware-player-for-hadoop-tutorials/
+
+Pay close attention to space needed to install the Hortonworks Sandbox on a VMWare (8.7 GB), So if you have time please follow instructions thoroughly given in this link: http://hortonworks.com/products/hortonworks-sandbox/#install
+
+Also look into the tutorials offered on the Hortonworks website as well!
