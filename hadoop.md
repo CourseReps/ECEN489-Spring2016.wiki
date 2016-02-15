@@ -23,3 +23,8 @@ These links assist in installing Hadoop a simple way for Windows, Linux users:
 Pay close attention to space needed to install the Hortonworks Sandbox on a VMWare (8.7 GB), So if you have time please follow instructions thoroughly given in this link: http://hortonworks.com/products/hortonworks-sandbox/#install
 
 Also look into the tutorials offered on the Hortonworks website as well!
+
+These links help Mac Users get started with installing Hadoop on their devices, includes additional resources as well.
+
+- http://amodernstory.com/2014/09/23/installing-hadoop-on-mac-osx-yosemite/
+- https://wiki.apache.org/hadoop/Running_Hadoop_On_OS_X_10.5_64-bit_(Single-Node_Cluster)
