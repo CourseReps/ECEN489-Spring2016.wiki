@@ -15,4 +15,7 @@ The project includes the following modules:
 
 Refer to this link for Setting up a Single Node Cluster: http://hadoop.apache.org/docs/current/hadoop-project-dist/hadoop-common/SingleCluster.html
 
-These links assist in installing Hadoop a simple way for Windows, Linux users: http://www.hadoopwizard.com/install-hadoop-on-windows-in-3-easy-steps-for-hortonworks-sandbox-tutorial/ , http://www.hadoopwizard.com/how-to-install-vmware-player-for-hadoop-tutorials/
+These links assist in installing Hadoop a simple way for Windows, Linux users: 
+
+- http://www.hadoopwizard.com/install-hadoop-on-windows-in-3-easy-steps-for-hortonworks-sandbox-tutorial/ 
+- http://www.hadoopwizard.com/how-to-install-vmware-player-for-hadoop-tutorials/
