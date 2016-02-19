@@ -10,6 +10,8 @@ Bluetooth is a wireless technology standard for exchanging data over short dista
 2. [Serial Communication](https://learn.sparkfun.com/tutorials/serial-communication) – Bluetooth is like a RF version of serial communication.
 3. [Hexadecimal](https://en.wikipedia.org/wiki/Hexadecimal) – Bluetooth devices all have a unique address, which is usually presented as a hexadecimal value.
 
+![](https://github.com/leoyyx2009/leoyyx2009.github.com/blob/master/picture%20for%20wiki/mac.png)
+
 ![](https://github.com/leoyyx2009/leoyyx2009.github.com/blob/master/picture%20for%20wiki/compare.png)
 
 # Android API for Bluetooth
