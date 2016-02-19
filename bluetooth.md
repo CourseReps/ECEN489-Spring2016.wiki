@@ -29,7 +29,7 @@ Android provides Bluetooth API to perform these different operations:
 
 ## Turning on Bluetooth
 
-The first thing to get Bluetooth adaptor:
+You need to get Bluetooth adaptor:
 
 `BluetoothAdapter mBluetoothAdapter = BluetoothAdapter.getDefaultAdapter();
 if (mBluetoothAdapter == null) {
