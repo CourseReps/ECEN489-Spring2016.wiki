@@ -14,7 +14,7 @@ Craigslist: With 80 million classified ads posted every month, Craigslist needs 
 
 * Shutterfly uses MongoDB for its photo platform. As of 2013, the photo platform stores 18 billion photos uploaded by Shutterfly's 7 million users.[https://gigaom.com/2011/01/28/real-world-nosql-mongodb-at-shutterfly/]
 
-List of the key differences between SQL and NoSQL (MongoDB) [https://www.mongodb.com/nosql-explained]:
+List of the key differences between SQL and NoSQL (MongoDB) [https://www.mongodb.com/nosql-explained]:<BR>
 ![](https://github.com/CourseReps/ECEN489-Spring2016/blob/master/Students/johnlusher/Images/mongodb_1.png)
 
 
