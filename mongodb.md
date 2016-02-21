@@ -22,10 +22,38 @@ https://www.mongodb.org/downloads#production
 
 For Ubuntu Server 15.10 getting MondoDB installed and up and running wasn't too difficult.  Though not completely straightforward.  Below are the steps:<BR>
 
-1. 
+1. Import the public key used by the package management system
+`sudo apt-key adv --keyserver hkp://keyserver.ubuntu.com:80 --recv EA312927`
 
+2. Reload local package database
+`sudo apt-get update`
 
-References and for more information please see:<BR>
+3. Install the MongoDB packages
+`sudo apt-get install -y mongodb-org`
+
+4. Create a file /lib/systemd/system/mongodb.service and include
+`[Unit]
+Description=High-performance, schema-free document-oriented database
+After=network.target
+
+[Service]
+User=mongodb
+ExecStart=/usr/bin/mongod --quiet --config /etc/mongodb.conf
+
+[Install]
+WantedBy=multi-user.target`
+
+5. Install Upstart
+`sudo apt-get install upstart-sysv`
+
+6. Reboot Server
+
+7. Start the MondoDB service
+`sudo service mongod start`
+
+You are now ready to build databases and use various APIs to access the MongoDB from your applications.  MongoDB has a shell based interface and does not have a GUI as such.  However, if you want there are GUIs to enabled configuration and management of your databases.  One such interface is located here https://www.npmjs.com/package/mongo-express.
+
+For more information and references please see:<BR>
 https://www.mongodb.com/
 https://www.mongodb.com/nosql-explained
 https://en.wikipedia.org/wiki/MongoDB
