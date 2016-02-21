@@ -17,9 +17,15 @@ Craigslist: With 80 million classified ads posted every month, Craigslist needs 
 List of the key differences between SQL and NoSQL (MongoDB) [https://www.mongodb.com/nosql-explained]:<BR>
 ![](https://github.com/CourseReps/ECEN489-Spring2016/blob/master/Students/johnlusher/Images/mongodb_1.png)
 
+# How to being development with MongoDB
+https://www.mongodb.org/downloads#production
+
+For Ubuntu Server 15.10 getting MondoDB installed and up and running wasn't too difficult.  Though not completely straightforward.  Below are the steps:<BR>
+
+1. 
 
 
-References and for more information please see:
+References and for more information please see:<BR>
 https://www.mongodb.com/
 https://www.mongodb.com/nosql-explained
 https://en.wikipedia.org/wiki/MongoDB
