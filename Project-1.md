@@ -109,6 +109,137 @@ pulldata(transmitID, RSSI, receiveID, orient);
 It is split up into two different functions. A pulldata function and a pushtodb function. The pull data function returns an array of strings in order to easily display updated information on the user interface. The pushtodb function creates a JSON object and pushes it to the local database with the correct data types.
 ###IMU and GPS Data  
 ----
+In this section, we will discuss the function that will call the GPS (Global Positioning System) Data and IMU (Inertial Measurement Unit) data. Android platforms have the data GPS and IMU (under SensorManager) within the System Fuctions. As you can see below is the class written noted as GPSTracker.java. From this class, the latitude and longitude was able to be pulled and integrated into the main core app.
+
+```javascript
+package com.example.chaance.gpstracker;
+
+import android.Manifest;
+import android.content.pm.PackageManager;
+import android.location.Location;
+import android.location.LocationListener;
+import android.location.LocationManager;
+import android.os.Bundle;
+import android.provider.Settings;
+import android.app.Activity;
+import android.content.Context;
+import android.content.Intent;
+import android.support.v4.app.ActivityCompat;
+import android.view.Menu;
+import android.view.View;
+import android.widget.EditText;
+import android.widget.Toast;
+
+public class MainActivity extends Activity implements LocationListener {
+
+    private LocationManager locationManager;
+
+    @Override
+    protected void onCreate(Bundle savedInstanceState) {
+
+        super.onCreate(savedInstanceState);
+        setContentView(R.layout.activity_main);
+
+        locationManager = (LocationManager) getSystemService(Context.LOCATION_SERVICE);
+
+        if (ActivityCompat.checkSelfPermission(this, Manifest.permission.ACCESS_FINE_LOCATION) != PackageManager.PERMISSION_GRANTED && ActivityCompat.checkSelfPermission(this, Manifest.permission.ACCESS_COARSE_LOCATION) != PackageManager.PERMISSION_GRANTED) {
+            // TODO: Consider calling
+            //    ActivityCompat#requestPermissions
+            // here to request the missing permissions, and then overriding
+            //   public void onRequestPermissionsResult(int requestCode, String[] permissions,
+            //                                          int[] grantResults)
+            // to handle the case where the user grants the permission. See the documentation
+            // for ActivityCompat#requestPermissions for more details.
+            return;
+        }
+        locationManager.requestLocationUpdates(LocationManager.GPS_PROVIDER,
+                2000, 1, this);
+
+    }
+
+    @Override
+    public void onLocationChanged(Location location) {
+
+        String msg = "New Latitude: " + location.getLatitude()    // <------- This data was pulled
+                + "New Longitude: " + location.getLongitude();    // <------- This data was pulled
+
+        Toast.makeText(getBaseContext(), msg, Toast.LENGTH_LONG).show();
+    }
+
+    @Override
+    public void onProviderDisabled(String provider) {
+
+        Intent intent = new Intent(Settings.ACTION_LOCATION_SOURCE_SETTINGS);
+        startActivity(intent);
+        Toast.makeText(getBaseContext(), "Gps is turned off!! ",
+                Toast.LENGTH_SHORT).show();
+    }
+
+    @Override
+    public void onProviderEnabled(String provider) {
+
+        Toast.makeText(getBaseContext(), "Gps is turned on!! ",
+                Toast.LENGTH_SHORT).show();
+    }
+
+    @Override
+    public void onStatusChanged(String provider, int status, Bundle extras) {
+        // TODO Auto-generated method stub
+
+    }
+
+}
+And from the AndroidMansifest.xml file that was integrated into the core app, we needed provide permission for GPS to be accessed.
+
+    <uses-permission android:name="android.permission.INTERNET" />
+        <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+
+----
+##Antenna Setup  
+
+The configuration of XBEE
+
+* The function set should be XBee Pro 802.15.4 10ef.
+* The PAN ID and the channel of two XBees should be the same.
+* We set both XBee as end device.
+* Radio module operating modes: 1. Application Transparent (AT) operating mode. 2. API operating mode. 3. API escaped operating mode 
+(We set API mode to API escaped operating mode) : API escaped operating mode (AP = 2) works similarly to API mode. The only         difference is that when working in API escaped mode, some bytes of the API frame specific data must be escaped.
+* Address: 
+```javascript
+    Destination Address High of Transmitter: 0013A200
+    Destination Address Low of Transmitter: 40C556C5
+    Destination Address High of Receiver: 0013A200
+    Destination Address Low of Receiver: 40C556CE
+    16-bit Source Address of Receiver: 0817
+    16-bit Source Address of Receiver: default
+Data
+
+{
+ID of Transmitter: 78(Defined in Transmitter)
+ID of Receiver: 87(Defined in Receiver)
+Random number: 0 ~ 255
+RSSI
+} 
+The communication setup
+
+void setup() {
+      // put your setup code here, to run once:
+      Serial.begin(baud);
+      Serial3.begin(baud);
+      xbee.setSerial(Serial3);
+      pinMode(ledPin, OUTPUT);
+}
+XBee- arduino API: https://github.com/leoyyx2009/xbee-arduino
+
+Send data:
+  Tx16Request Tx16 = Tx16Request(0x0817, payload, sizeof(payload));
+  xbee.send(Tx16);
+Receive data:
+  xbee.readPacket();
+  xbee.getResponse().getRx16Response(rx16);
+Source code of transmitter: https://github.com/CourseReps/ECEN489-Spring2016/blob/master/Project1/XBEE/src%20of%20TX/TX.ino
+Source code of receiver: https://github.com/CourseReps/ECEN489-Spring2016/blob/master/Project1/XBEE/src%20of%20RX/RX.ino
+
 ##Antenna Setup  
 
 The configuration of XBEE
