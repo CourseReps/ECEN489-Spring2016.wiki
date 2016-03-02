@@ -189,6 +189,7 @@ public class MainActivity extends Activity implements LocationListener {
     }
 
 }
+```
 And from the AndroidMansifest.xml file that was integrated into the core app, we needed provide permission for GPS to be accessed.
 
     <uses-permission android:name="android.permission.INTERNET" />
