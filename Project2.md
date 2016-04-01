@@ -68,3 +68,43 @@ This portion of Project 2 focused on the Alignment fragment. Its purpose is to s
 The graphic was creating using the OpenGL ES 2.0 API. The OpenGL library is intended for creating 3D graphics, which was the original intention. However this turned out to be very difficult, so I decided to create a 2D graphic. I stuck with the OpenGL API since all of the resources were already set up. The graphic utilizes: a GLSurfaceView to actually display the image and instantiate the renderer, a renderer which instantiates the square, sets up a model view projection matrix (so that the square is square regardless of the viewport), and loads the shader code and actually draws the graphic, and a Square class which lays out the image's geometry and shader code and includes the routine to draw the shape. The GLSurfaceView is included in the alignment fragment's .xml file. The rest of the alignment graphic is implemented in the alignment fragment class. The onCreate method starts a thread to periodically update the textviews showing the yaw, pitch, and roll, as well as run an updateGraphic routine. This routine pulls orientation preferences set by the user and checks the IMU readings against these values to determine if the phone is within the set tolerances. The color of the square is determined by the orientation of the phone. If it is within the set tolerances, the square is green. If the phone is just outside the set tolerances within a certain margin, the square does a gradient from green to red. Once the phone is outside of this margin, the square is red. Once the phone's orientation is checked against these preferences, the color of the square is set and it is redrawn. 
 
 The alignment fragment also pauses automatic data collection if the phone is outside of the tolerances and the user has checked the checkbox to enable this functionality. If the checkbox is checked, the updateGraphic method will update a static boolean variable depending on whether or not the phone is in alignment. Then, in the thread in the main fragment used for automatic data collection, an if statement was added so that data is only collected if the variable is set to 'true'. Finally, toast notifications were added to alert the user when automatic data collection is paused or resumed as a result of a change in orientation.
+
+
+###Doxygen
+To begin a template was created for the various team members to comment different pieces of code correctly.
+
+First example is for commenting of a file.
+```
+/** 
+* @file Example.java 
+* 
+* @brief A short description of the file - what does it contain, what is it's purpose, ... 
+* 
+**/
+```
+Second example is for commenting of a class
+```
+/** 
+* @class Example 
+* 
+* @brief A short description of the class 
+* 
+* A more detailed class description 
+*/ 
+```
+Third example is for commenting of a function
+```
+/** 
+* @fn function name
+* @brief A short function description 
+* 
+* A more detailed function description (Only use detailed description if the function needs explanation otherwise your brief description * should suffice)
+*/ 
+```
+
+inline variable commenting
+```
+int var; /*!< Detailed description after the member */
+```
+
+After the template code was monitored to make sure correct commenting was occurring and doxygen was compiled periodically through the process of project creation. The final addition was the main page which gives a description of the app and a list of the people involved. Unfortunately there is an issue with one of the doxygen pages that has yet to be solved. It is displayed horizontally as opposed to vertically so one must scroll horizontally to see all of the classes.
