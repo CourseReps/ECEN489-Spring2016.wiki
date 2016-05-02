@@ -3,6 +3,9 @@
 ###Description
 
 ###Partitions
+*App
+
+*Server
 
 ###Problems Encountered
 
