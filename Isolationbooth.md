@@ -3,9 +3,9 @@
 ###Description
 
 ###Partitions
-*App
+   *App
 
-*Server
+   *Server
 
 ###Problems Encountered
 
