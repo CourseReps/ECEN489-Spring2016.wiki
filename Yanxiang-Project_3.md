@@ -3,7 +3,7 @@
 
 ## Synopsis
 
-The objective of this project is to build the APP which can recognize the speech and translate the words. Another interesting feature of this APP is that it can send message to other persons who use the same APP on their mobile device.  You can use this app as chat tool. What's more, even if you speak different languages, you can use the APP translate what the other persons say and listen to the result of translation. 
+The objective of this project is to build the APP which can recognize the speech and translate the words. Another interesting feature of this APP is that it can send messages to a group of people. You can use this app as chat tool. What's more, even if you speak different languages, you can use this APP translate what the other persons say and listen to the result of translation. 
 ###Speech to Text (Voice recognition)
 --
 Actually, android comes with an inbuilt feature speech to text through which you can provide speech input to your app. In the background how voice inout works is, the speech inout will be streamed to a server. On the server voice will be converted to text and finally text will be sent back to our app.
