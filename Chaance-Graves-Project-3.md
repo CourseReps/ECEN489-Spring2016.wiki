@@ -14,6 +14,7 @@ Pictured Below is the 2 button U.I. for accessing the Camera and the Web associa
 - Orientation sensor API.
 
 Below is the classes used for CameraView and CameraProjectActivity. These classes in particualar were responsible for handling the the Surface view rendering of the Sphere when the camera is open.
+![slide1 1](https://cloud.githubusercontent.com/assets/8324056/15030911/ba258b76-121a-11e6-9cab-da2e1c6b34ca.PNG)
 
 ### CameraView.java
 ```javascript
@@ -1034,6 +1035,9 @@ this Moon_phase = Moon_phase;
 Chaance Graves
 </body>
 ``` 
+Below is a sample of the HTML file containing the JavaScript program.
+![calculator sample](https://cloud.githubusercontent.com/assets/8324056/15030997/5249845c-121b-11e6-9a6f-15aa674205be.PNG)
+
 ## Project Checklist
 - Framework for Augmented reality activity and Simple two button interface was created.
 - 3D rendered sphere model was successfully created on placed on the Surfaceview of the phone screen.
@@ -1043,3 +1047,11 @@ Chaance Graves
 - 2D image wrapping of sphere indicating the phases from the calculator - 8 phases can be rendered with a switch/case statement on top of the the Sphere.
 - Save the data to a .txt file for the user to access in a later time.  
 - A more defined robust method to convert ecliptic coordinates to phone orientation data parameters. (yaw, pitch, roll)
+
+## References
+Below are key references used in the development of this project.
+- http://www.codeproject.com/Articles/548981/Mobile-Augmented-Reality-with-Android-and-OpenglES
+- http://www.programering.com/a/MDM3cjNwATU.html
+- http://developer.android.com/guide/webapps/webview.html
+- https://play.google.com/store/apps/details?id=europe.de.ftdevelop.aviation.solar&hl=en
+
