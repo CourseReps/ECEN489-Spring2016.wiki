@@ -65,16 +65,8 @@ To achieve these functionalities, I used Google Cloud Messaging API. Google Clou
 
 In order to use GCM, we need to go through the following steps:
 
-* Register with Google Console and enable GCM
-1. Obtain Sender ID (Project Number)
-2. Obtain Server API Key
+* Register with Google Console and enable GCM: 1.Obtain Sender ID (Project Number); 2.Obtain Server API Key
 
-2. Integrate GCM into our Android app
-* Register for an instance ID and generate a token
-* Transmit the token to our web server
-* Register a GCM Receiver to handle incoming messages
-* Register an InstanceID Listener Service to handle updated tokens
+* Integrate GCM into our Android app: 1.Register for an instance ID and generate a token; 2.Transmit the token to our web server; 3.Register a GCM Receiver to handle incoming messages; 4.Register an InstanceID Listener Service to handle updated tokens
 
-3. Develop HTTP Server with GCM endpoints
-* Endpoint for registering a user with a registration token
-* Endpoint for sending a push notification to a specified set of registration tokens
+*Develop HTTP Server with GCM endpoints: 1.Endpoint for registering a user with a registration token; 2.Endpoint for sending a push notification to a specified set of registration tokens.
