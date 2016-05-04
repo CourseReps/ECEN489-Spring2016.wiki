@@ -1,7 +1,7 @@
 # Project 3
 --
 
-## Synopsis
+## Overview
 
 The objective of this project is to build the APP which can recognize the speech and translate the words. Another interesting feature of this APP is that it can send messages to a group of people. You can use this app as chat tool. What's more, even if you speak different languages, you can use this APP translate what the other persons say and listen to the result of translation. 
 ###Speech to Text (Voice recognition)
