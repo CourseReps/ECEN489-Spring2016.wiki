@@ -5,11 +5,13 @@
 
 This project allows a user to control their computer's mouse cursor by tilting an Android device. An app running on the Android device is able to read the device's orientation, filter the orientation data for varying levels of sensitivity, and send this data to a target computer. Once the user presses the button to send data to the computer, the phone will periodically store orientation data in a list, filter this data, and then send this data to the target computer via a UDP socket. The computer will be running a Java program that is listening for the incoming packets. Once it receives a packet, it will convert the device rotations into cursor movement. The program was further extended to allow the Java program to forward incoming messages to a secondary server running the same program when multiple devices connect at the same time. This part of the project was created with the idea that it would be used to play a sort of randomized LAN Pong game. All users connect to the same machine, but some are sent to the secondary machine. Each machine runs a LAN Pong client and the two machines play against each other. However, users do not know which machine is receiving their mouse movements. 
 
+My project 3 directory can be found here https://github.com/CourseReps/ECEN489-Spring2016/tree/master/Students/samshore/project3
+
 
 ###ANDROID APP 
 
 source code can be found here:
-https://github.com/CourseReps/ECEN489-Spring2016/blob/master/Students/samshore/project3/ClientApp/app/src/androidTest/java/io/github/samshore/clientapp/ApplicationTest.java
+https://github.com/CourseReps/ECEN489-Spring2016/blob/master/Students/samshore/project3/ClientApp/app/src/main/java/io/github/samshore/clientapp/MainActivity.java
 
 The Android application is fairly simplistic and consists of only one activity. The GUI includes to text fields: one for the IP address of the target machine, and one for the desired filter length (a longer filter will result in a less sensitive, more "viscous", response from the cursor). Below these text fields are two buttons. The connect button begins the process of recording data and sending data to the server, whereas the disconnect button stops this process. At the top of the app, there is a small textview that indicates whether or not the device is sending data.
 
