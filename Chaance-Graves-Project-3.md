@@ -651,7 +651,7 @@ public class WebViewActivity extends Activity {
 ```
 And here is the Javascript calculator program in html format.
 
-###: Lunar finder Calculator
+### Lunar finder Calculator.html
 ```javascript
 
 <html>
