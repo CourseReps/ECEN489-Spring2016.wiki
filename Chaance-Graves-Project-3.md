@@ -75,7 +75,7 @@ public class CameraView extends SurfaceView implements Callback {
 ``` 
 
 ### CameraProjectActivity.java
-```
+```java
 package com.test;
 
 import android.app.Activity;
