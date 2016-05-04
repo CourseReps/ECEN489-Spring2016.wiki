@@ -26,9 +26,12 @@ To simplify this app, I only set 5 language options for users to choose from. Ac
 
 At the latest version, I start to use Microsoft Translate API, because this one is free while the Google Translate API may cost some money. It is still very easy to use it by following these steps:
 
-*Sign-in to Azure DataMarket with a Microsoft Account: Create a Microsoft Account (username and password) which allows you to sign-in to Azure DataMarket.
-*Subscribe to the Microsoft Translator API: Subscribe to the plan that meets your monthly volume user requirements. Each offer has a free subscription plan available to all users. The free plan has the same features and functionalities as the paid plans and does not have an expiration date.
-*Register your application and create your Client ID and Client Secret: The Client ID and Client Secret values are used to authenticate your service when you call the Translator API from your application. Take note of the Client ID and Client Secret fields and keep these values confidential. You will need these when you develop your app.
+* Sign-in to Azure DataMarket with a Microsoft Account: Create a Microsoft Account (username and password) which allows you to sign-in to Azure DataMarket.
+
+* Subscribe to the Microsoft Translator API: Subscribe to the plan that meets your monthly volume user requirements. Each offer has a free subscription plan available to all users. The free plan has the same features and functionalities as the paid plans and does not have an expiration date.
+
+* Register your application and create your Client ID and Client Secret: The Client ID and Client Secret values are used to authenticate your service when you call the Translator API from your application. Take note of the Client ID and Client Secret fields and keep these values confidential. You will need these when you develop your app.
+
 `    public String translate(String text) throws Exception{`
         `// Set the Client ID / Client Secret once per JVM. It is set statically and applies to all services`
         `Translate.setClientId("leoyyx2009"); //Change this`
