@@ -15,7 +15,6 @@ This app will track the position of the Moon via a 3D rendering and would be abl
 Below is the classes used for CameraView and CameraProjectActivity. These classes in particualar were responsible for handling the the Surface view rendering of the Sphere when the camera is open.
 
 ### CameraView.java
-
 ```javascript
 
 package com.test;
@@ -73,7 +72,6 @@ public class CameraView extends SurfaceView implements Callback {
     }
 }
 ``` 
-
 ### CameraProjectActivity.java
 ```java
 package com.test;
