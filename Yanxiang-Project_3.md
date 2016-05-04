@@ -24,7 +24,7 @@ At the beginning, I utilize Google Translate API to implement this functionality
 
 To simplify this app, I only set 5 language options for users to choose from. Actually, the number of languages it can translate can be up to 90.
 
-At the latest version, I start to use Microsoft Translate API, because this one is free while the Google Translate API may cost some money. It is still very easy to use it by following these steps:
+For the latest version, I start to use Microsoft Translate API, because this one is free while the Google Translate API may cost some money. It is still very easy to use it by following these steps:
 
 * Sign-in to Azure DataMarket with a Microsoft Account: Create a Microsoft Account (username and password) which allows you to sign-in to Azure DataMarket.
 
