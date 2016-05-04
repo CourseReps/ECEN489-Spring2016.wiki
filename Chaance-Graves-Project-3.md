@@ -5,6 +5,7 @@
 
 This app will track the position of the Moon via a 3D rendering and would be able to update information to the User such as (Ecliptic Latitude and Longitude, Phase, and distance in km). A Javascript based program was written in conjuction with obtaining the aforementionded values. From there it will be able to allow the user to open the camera screen to get an accurate representation of the location of the moon basesd's on the calculator's results. This app would be useful for any astronomy enthusiast or anybody wanting to get a sense of where the Moon can be agorithmatically.
 
+Pictured Below is the 2 button U.I. for accessing the Camera and the Web associated with Lunar finder's Main Activity.
 
 ## Features and API's used
 - Augmented Reality with Camera API and OpenGL ES2.
