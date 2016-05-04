@@ -33,12 +33,15 @@ At the latest version, I start to use Microsoft Translate API, because this one 
 * Register your application and create your Client ID and Client Secret: The Client ID and Client Secret values are used to authenticate your service when you call the Translator API from your application. Take note of the Client ID and Client Secret fields and keep these values confidential. You will need these when you develop your app.
 
 `    public String translate(String text) throws Exception{`
+
         `// Set the Client ID / Client Secret once per JVM. It is set statically and applies to all services`
+
         `Translate.setClientId("leoyyx2009"); //Change this`
         `Translate.setClientSecret("a6OqAafzSYis4ZKMWd+EWgE4g5NvwhGnJ9faDcEhCyM="); //change`
         `String translatedText = "";`
         `translatedText = Translate.execute(text, Language.ENGLISH);`
         `return translatedText;`
+
     `}`
 
 ###Tomcat server(old version)
@@ -57,6 +60,7 @@ To do so, we need first to establish a server: ServerSocket server = new ServerS
 --
 
 This new version is able to allow several persons to chat together, like a chat room. What's more, you can communicate with the person who speaks an another language. This APP will be able to translate the latest chat history and speak out the result of translation.
+
 To achieve these functionalities, I used Google Cloud Messaging API. Google Cloud Messaging for Android (GCM) is a service that allows you to send data from your server to your users' Android-powered device and also to receive messages from devices on the same connection.
 
 In order to use GCM, we need to go through the following steps:
@@ -64,11 +68,13 @@ In order to use GCM, we need to go through the following steps:
 1. Register with Google Console and enable GCM
 * Obtain Sender ID (Project Number)
 * Obtain Server API Key
+
 2. Integrate GCM into our Android app
 * Register for an instance ID and generate a token
 * Transmit the token to our web server
 * Register a GCM Receiver to handle incoming messages
 * Register an InstanceID Listener Service to handle updated tokens
+
 3. Develop HTTP Server with GCM endpoints
 * Endpoint for registering a user with a registration token
 * Endpoint for sending a push notification to a specified set of registration tokens
