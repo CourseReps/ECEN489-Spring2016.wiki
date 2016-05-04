@@ -69,4 +69,4 @@ In order to use GCM, we need to go through the following steps:
 
 * Integrate GCM into our Android app: 1.Register for an instance ID and generate a token; 2.Transmit the token to our web server; 3.Register a GCM Receiver to handle incoming messages; 4.Register an InstanceID Listener Service to handle updated tokens
 
-*Develop HTTP Server with GCM endpoints: 1.Endpoint for registering a user with a registration token; 2.Endpoint for sending a push notification to a specified set of registration tokens.
+* Develop HTTP Server with GCM endpoints: 1.Endpoint for registering a user with a registration token; 2.Endpoint for sending a push notification to a specified set of registration tokens.
